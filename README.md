@@ -46,4 +46,4 @@ lifelink-blood-management/
 
 ## 🛢️ Supabase Database Schema
 The complete SQL file containing all 15 tables, Row Level Security (RLS) policies, triggers, and seed data is saved at:
-- `supabase_schema.sql` (or `C:\Users\Gadget360\.gemini\antigravity\scratch\supabase_schema.sql`)
+- `supabase_schema.sql` (or `C:\Users\Gadget360\.gemini\antigravity\scratch\supabase_schema.sql`) 
